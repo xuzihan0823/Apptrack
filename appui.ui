@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>appui</class>
+ <widget class="QMainWindow" name="appui">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1080</width>
+    <height>820</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>摸鱼计时器</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <property name="spacing">
+     <number>12</number>
+    </property>
+    <property name="leftMargin">
+     <number>16</number>
+    </property>
+    <property name="topMargin">
+     <number>16</number>
+    </property>
+    <property name="rightMargin">
+     <number>16</number>
+    </property>
+    <property name="bottomMargin">
+     <number>16</number>
+    </property>
+    <item>
+     <layout class="QHBoxLayout" name="headerLayout">
+      <property name="spacing">
+       <number>12</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="logoLabel">
+        <property name="minimumSize">
+         <size>
+          <width>56</width>
+          <height>56</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>56</width>
+          <height>56</height>
+         </size>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="titleLayout">
+        <item>
+         <widget class="QLabel" name="titleLabel">
+          <property name="styleSheet">
+           <string notr="true">font-size: 28px; font-weight: 700;</string>
+          </property>
+          <property name="text">
+           <string>摸鱼计时器</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="rangeLabel">
+          <property name="styleSheet">
+           <string notr="true">color: #666666;</string>
+          </property>
+          <property name="text">
+           <string>今日总览</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="detailsButton">
+        <property name="minimumSize">
+         <size>
+          <width>170</width>
+          <height>44</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>查看详细统计</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="statusLabel">
+        <property name="styleSheet">
+         <string notr="true">padding: 8px 12px; background: #eef5ff; border: 1px solid #c8dcff; border-radius: 8px;</string>
+        </property>
+        <property name="text">
+         <string>准备中</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="summaryLayout">
+      <property name="spacing">
+       <number>12</number>
+      </property>
+      <item>
+       <widget class="QGroupBox" name="todayGroup">
+        <property name="title">
+         <string>今日前台总时长</string>
+        </property>
+        <layout class="QVBoxLayout" name="todayGroupLayout">
+         <item>
+          <widget class="QLabel" name="foregroundValueLabel">
+           <property name="styleSheet">
+            <string notr="true">font-size: 30px; font-weight: 700;</string>
+           </property>
+           <property name="text">
+            <string>0 秒</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="currentAppGroup">
+        <property name="title">
+         <string>当前前台应用</string>
+        </property>
+        <layout class="QVBoxLayout" name="currentAppLayout">
+         <property name="spacing">
+          <number>10</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="currentAppIconLabel">
+           <property name="minimumSize">
+            <size>
+             <width>48</width>
+             <height>48</height>
+            </size>
+           </property>
+           <property name="maximumSize">
+            <size>
+             <width>48</width>
+             <height>48</height>
+            </size>
+           </property>
+           <property name="text">
+            <string/>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="currentAppLabel">
+           <property name="styleSheet">
+            <string notr="true">font-size: 22px; font-weight: 700;</string>
+           </property>
+           <property name="text">
+            <string>无前台应用</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="currentAppDurationLabel">
+           <property name="styleSheet">
+            <string notr="true">color: #444444;</string>
+           </property>
+           <property name="text">
+            <string>今日累计：0 秒</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="appsGroup">
+        <property name="title">
+         <string>今日已使用应用数</string>
+        </property>
+        <layout class="QVBoxLayout" name="appsGroupLayout">
+         <item>
+          <widget class="QLabel" name="appsCountLabel">
+           <property name="styleSheet">
+            <string notr="true">font-size: 30px; font-weight: 700;</string>
+           </property>
+           <property name="text">
+            <string>0</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="appListGroup">
+      <property name="title">
+       <string>今日应用排行</string>
+      </property>
+      <layout class="QVBoxLayout" name="appListLayout">
+       <item>
+        <widget class="QTableWidget" name="appTableWidget">
+         <property name="editTriggers">
+          <set>QAbstractItemView::NoEditTriggers</set>
+         </property>
+         <property name="selectionMode">
+          <enum>QAbstractItemView::NoSelection</enum>
+         </property>
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <column>
+          <property name="text">
+           <string>应用</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>今日前台</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>今日后台</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>总计</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1080</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

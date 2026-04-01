@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Appdialog</class>
+ <widget class="QDialog" name="Appdialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1120</width>
+    <height>780</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>详细统计</string>
+  </property>
+  <layout class="QVBoxLayout" name="dialogLayout">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>16</number>
+   </property>
+   <property name="topMargin">
+    <number>16</number>
+   </property>
+   <property name="rightMargin">
+    <number>16</number>
+   </property>
+   <property name="bottomMargin">
+    <number>16</number>
+   </property>
+   <item>
+    <layout class="QHBoxLayout" name="headerLayout">
+     <item>
+      <layout class="QVBoxLayout" name="titleLayout">
+       <item>
+        <widget class="QLabel" name="titleLabel">
+         <property name="styleSheet">
+          <string notr="true">font-size: 28px; font-weight: 700;</string>
+         </property>
+         <property name="text">
+          <string>详细统计</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="subtitleLabel">
+         <property name="styleSheet">
+          <string notr="true">color: #666666;</string>
+         </property>
+         <property name="text">
+          <string>查看近 30 天和近 6 个月的应用使用情况</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <spacer name="headerSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QLabel" name="selectorLabel">
+       <property name="text">
+        <string>应用</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="appComboBox">
+       <property name="minimumSize">
+        <size>
+         <width>260</width>
+         <height>36</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="summaryLayout">
+     <property name="spacing">
+      <number>12</number>
+     </property>
+     <item>
+      <widget class="QGroupBox" name="selectedAppGroup">
+       <property name="title">
+        <string>当前选择</string>
+       </property>
+       <layout class="QVBoxLayout" name="selectedAppGroupLayout">
+        <item>
+         <widget class="QLabel" name="selectedAppLabel">
+          <property name="styleSheet">
+           <string notr="true">font-size: 22px; font-weight: 700;</string>
+          </property>
+          <property name="text">
+           <string>暂无数据</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="recent30DaysGroup">
+       <property name="title">
+        <string>近 30 天前台总时长</string>
+       </property>
+       <layout class="QVBoxLayout" name="recent30DaysLayout">
+        <item>
+         <widget class="QLabel" name="recent30DaysValueLabel">
+          <property name="styleSheet">
+           <string notr="true">font-size: 26px; font-weight: 700;</string>
+          </property>
+          <property name="text">
+           <string>0 秒</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="currentMonthGroup">
+       <property name="title">
+        <string>本月前台总时长</string>
+       </property>
+       <layout class="QVBoxLayout" name="currentMonthLayout">
+        <item>
+         <widget class="QLabel" name="currentMonthValueLabel">
+          <property name="styleSheet">
+           <string notr="true">font-size: 26px; font-weight: 700;</string>
+          </property>
+          <property name="text">
+           <string>0 秒</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="dailyChartGroup">
+     <property name="title">
+      <string>近 30 天每日前台时长</string>
+     </property>
+     <layout class="QVBoxLayout" name="dailyChartGroupLayout">
+      <item>
+       <widget class="QWidget" name="dailyChartContainer" native="true"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="monthlyChartGroup">
+     <property name="title">
+      <string>近 6 个月每月前台时长</string>
+     </property>
+     <layout class="QVBoxLayout" name="monthlyChartGroupLayout">
+      <item>
+       <widget class="QWidget" name="monthlyChartContainer" native="true"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

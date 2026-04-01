@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="app_logo.png">PixPin_2026-03-25_20-30-01.png</file>
+    </qresource>
+</RCC>
